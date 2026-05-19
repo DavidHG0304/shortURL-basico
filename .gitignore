@@ -1,0 +1,5 @@
+#this file include the files that should be ignored by git, such as node_modules, .env, etc.
+node_modules
+.env
+dist
+
